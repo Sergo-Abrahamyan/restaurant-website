@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Bella Cucina — Italian Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">🍝 La Bella Cucina</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#reserve">Reserve</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="reserve-btn">Book a Table</button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Authentic Italian Cuisine</h1>
+      <p>Experience the taste of Italy in the heart of the city</p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn btn-primary">View Menu</a>
+        <a href="#reserve" class="btn btn-outline">Reserve a Table</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <h2 class="section-title">Our Menu</h2>
+      <div class="menu-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="starters">Starters</button>
+        <button class="filter-btn" data-filter="mains">Mains</button>
+        <button class="filter-btn" data-filter="desserts">Desserts</button>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card" data-cat="starters">
+          <div class="menu-img">🥗</div>
+          <div class="menu-info">
+            <h3>Bruschetta al Pomodoro</h3>
+            <p>Toasted bread with fresh tomatoes, basil and olive oil</p>
+            <span class="price">$8</span>
+          </div>
+        </div>
+        <div class="menu-card" data-cat="starters">
+          <div class="menu-img">🧀</div>
+          <div class="menu-info">
+            <h3>Burrata Caprese</h3>
+            <p>Fresh burrata, heirloom tomatoes, basil pesto</p>
+            <span class="price">$14</span>
+          </div>
+        </div>
+        <div class="menu-card" data-cat="mains">
+          <div class="menu-img">🍝</div>
+          <div class="menu-info">
+            <h3>Spaghetti Carbonara</h3>
+            <p>Guanciale, eggs, Pecorino Romano, black pepper</p>
+            <span class="price">$22</span>
+          </div>
+        </div>
+        <div class="menu-card" data-cat="mains">
+          <div class="menu-img">🍕</div>
+          <div class="menu-info">
+            <h3>Pizza Margherita</h3>
+            <p>San Marzano tomatoes, fior di latte, fresh basil</p>
+            <span class="price">$18</span>
+          </div>
+        </div>
+        <div class="menu-card" data-cat="mains">
+          <div class="menu-img">🥩</div>
+          <div class="menu-info">
+            <h3>Osso Buco alla Milanese</h3>
+            <p>Braised veal shank with gremolata and saffron risotto</p>
+            <span class="price">$34</span>
+          </div>
+        </div>
+        <div class="menu-card" data-cat="desserts">
+          <div class="menu-img">🍮</div>
+          <div class="menu-info">
+            <h3>Tiramisu Classico</h3>
+            <p>Espresso-soaked ladyfingers, mascarpone cream, cocoa</p>
+            <span class="price">$10</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reserve -->
+  <section class="reserve-section" id="reserve">
+    <div class="container">
+      <h2 class="section-title">Reserve a Table</h2>
+      <form class="reserve-form">
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Email Address" required />
+        </div>
+        <div class="form-row">
+          <input type="date" required />
+          <input type="time" required />
+        </div>
+        <div class="form-row">
+          <select>
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4+ Guests</option>
+          </select>
+          <input type="text" placeholder="Special Requests" />
+        </div>
+        <button type="submit" class="btn btn-primary">Confirm Reservation</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>🍝 La Bella Cucina</h3>
+          <p>Authentic Italian flavors since 2018</p>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <p>Mon–Thu: 12:00 – 22:00</p>
+          <p>Fri–Sun: 12:00 – 23:00</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p><i class="fas fa-map-marker-alt"></i> 15 Abovyan St, Yerevan</p>
+          <p><i class="fas fa-phone"></i> +374 10 123 456</p>
+        </div>
+      </div>
+      <p class="footer-copy">© 2024 La Bella Cucina. Built by Sergo Abrahamyan</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
